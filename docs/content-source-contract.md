@@ -35,3 +35,17 @@ Validated from ks-home via:
 
 - npm run content:schema:check
 - npm run content:source-contract:check
+
+## Dutch / Can-I source and comparison
+
+`rules/dutch.md` owns the English explanation and the plain-text comparison
+fields consumed by `ks-home`: `comparisonIllegal`, `comparisonCaptures`,
+`comparisonChecks`, `comparisonPawnCaptures`, `comparisonPromotions`,
+`comparisonReserves`, and `comparisonContext`. Its `summary` also supplies the
+Dutch rules-index description. Keep these fields consistent with the rule text.
+
+The original three-page BSG scan is preserved without modification at
+`binary/sources/bsg-wedstrijdboekje-1983-can-i.pdf`. The site build explicitly
+publishes it at `/sources/bsg-wedstrijdboekje-1983-can-i.pdf`; it does not publish
+arbitrary files from the content repository. Attribution belongs on the rules
+page; private correspondence is not part of the public source asset.

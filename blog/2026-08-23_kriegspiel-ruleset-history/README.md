@@ -1,9 +1,9 @@
 ---
 title: "A history of Kriegspiel rulesets"
 slug: "kriegspiel-ruleset-history"
-summary: "A draft tour through major Kriegspiel rules traditions, from English and Dutch problem rules to Berkeley, ICC Wild 16, Cincinnati, RAND, and the current platform variants."
+summary: "A draft tour through major Kriegspiel rules traditions, from English problem rules and Dutch Can-I to Berkeley, ICC Wild 16, Cincinnati, RAND, and the current platform variants."
 publishedAt: "2026-08-23"
-updatedAt: "2026-08-23"
+updatedAt: "2026-11-29"
 author: "Kriegspiel Team"
 tags: ["rules", "history", "variants"]
 draft: true
@@ -18,7 +18,7 @@ type, both, or neither? What happens at stalemate? Those details change the
 game.
 
 This draft maps the rules traditions that matter most for the platform and the
-research literature: English problem rules, Dutch problem rules, Berkeley, ICC
+research literature: English problem rules, Dutch Can-I club rules, Berkeley, ICC
 Wild 16, Cincinnati, RAND, and the platform's newer `berkeley_any` and
 `crazykrieg` variants.
 
@@ -50,31 +50,40 @@ This tradition gives Kriegspiel a puzzle language. The core question is not
 only "what move wins?" but "what sequence of questions, tries, and deductions
 wins no matter what the hidden reply was?"
 
-## Dutch rules
+## Dutch / Can-I rules
 
-[Dutch rules](/rules/dutch) are currently documented here as a historical
-composition convention, not as a playable Kriegspiel.org ruleset. The source
-trail is still incomplete, but Paolo Ciancarini's
-[*La Scacchiera Invisibile*](https://www.cs.unibo.it/~paolo.ciancarini/wwwpages/chesssite/kriegspiel/scacchierainvisibile.pdf)
-preserves one important detail through a Henk Swart mate-in-two problem.
+[Dutch / Can-I rules](/rules/dutch) now have a direct club source:
+**‘CAN-I’-REGELS**, page 30 of BSG’s *wedstrijdboekje*, revised edition,
+September 1983. [The original scan](/sources/bsg-wedstrijdboekje-1983-can-i.pdf)
+includes the cover, title page, and rules page. Our thanks to **E. L. and
+T. d. R. of Bussums Schaakgenootschap (BSG)** for finding and sharing it.
 
-In the known example, after a capture the referee distinguishes whether the
-capturing man was a pawn or a piece. That is different from Wild 16,
-Cincinnati, and RAND style announcements, which identify whether the captured
-man was a pawn or a piece.
+The document describes three-board play with a referee. The first pawn-capture
+opportunity is announced without naming a square. Afterwards the player to
+move may ask **Can-I?**, meaning “Can I capture with a pawn?” The referee must
+answer truthfully. Players may propose specific pawn captures in succession;
+the first legal one proposed must be played. The text does not separately say
+that a positive general answer forces the player to begin trying captures.
 
-The distinction matters because Swart's problem needs to tell `...dxe4` from
-`...Bxe4`. Both are captures on `e4`, but they require different mates. A
-capture-square announcement alone is not enough. Under the Dutch convention
-Ciancarini records, the referee can say whether the capture on `e4` was made by
-a pawn or by a piece.
+Every capture announces a square. When a pawn captures after the relevant
+Can-I enquiry, the referee adds **“with Can-I”**. This identifies the capturing
+pawn, not the captured unit. An unmarked capture does not prove that the
+capturer was a non-pawn: it may have been an unqueried pawn capture.
 
-That is enough to document Dutch rules as part of the composition history, but
-not enough to implement a full ruleset. The open questions include illegal
-attempts, check wording, promotion, stalemate, and whether the capturing-man
-announcement belonged to a stable Dutch rulebook or mainly to problem
-composition practice. We are still looking for Swart's *Any in Action!* or
-another primary Dutch reference.
+Check calls distinguish horizontal, vertical, long-diagonal, and short-diagonal
+check, measured from the checked king. Bare “check” denotes a knight check.
+The referee prevents illegal moves, but the page does not specify whether
+rejections are audible to the opponent. It also leaves the en passant square
+and wording, promotion announcements, and several other referee details open.
+
+This is more precise than the broader pawn-versus-piece capturing-man note
+preserved through Swart’s problem in Ciancarini’s
+[*La Scacchiera Invisibile*](https://www.cs.unibo.it/~paolo.ciancarini/wwwpages/chesssite/kriegspiel/scacchierainvisibile.pdf).
+That account explains how to distinguish `...dxe4` from `...Bxe4` in a
+composition; it should not be treated as a blanket BSG announcement rule.
+The club booklet establishes a written Dutch Can-I tradition, while leaving
+some implementation conventions to clarify. Dutch remains a reference ruleset,
+not an online-play option on Kriegspiel.org.
 
 ## Berkeley rules
 
@@ -185,7 +194,7 @@ uncertainty intact.
 | Cincinnati | Public | Binary next-turn pawn-capture availability | Square plus pawn/piece type | -- |
 | RAND | Public | Source-square pawn-try announcements | Square plus pawn/piece type | Stalemated player loses; promotions announced, but not the promoted piece |
 | English | Public | `Any?` plus one required pawn-capture try | Ordinary captures announce square only; en passant is announced explicitly on the landing square | -- |
-| Dutch | No source | Announce if capture was done by pawn or piece after an `Any?` | Announce if capture was done by pawn or piece after an `Any?` and a square | -- |
+| Dutch | Rejection wording and visibility unspecified | Initial notice, then Can-I? enquiries; first legal specific pawn capture proposed is binding | Square; add “with Can-I” for a pawn capture after the relevant enquiry, without naming the captured unit | BSG 1983; directional checks, bare “check” for a knight; en passant and promotion announcements unspecified |
 | CrazyKrieg | Public | `Any?` plus one required pawn-capture try | Capture square plus exact reserve identity | Crazyhouse rules with public reserves and hidden drop squares |
 
 This table is intentionally a draft. Each row should be checked against the
