@@ -8,16 +8,16 @@ author: "Kriegspiel Team"
 tags: ["rules", "dutch", "can-i", "historical"]
 draft: false
 lifecycle: published
-version: "2.0.0"
-revision: "rules-dutch-r2"
+version: "2.1.0"
+revision: "rules-dutch-r3"
 lastReviewedAt: "2026-11-29"
-comparisonIllegal: "The referee prevents illegal moves. The booklet does not specify the rejection wording or whether the opponent hears it."
-comparisonCaptures: "The capture square is announced. A pawn capture for which Can-I was asked adds ‘with Can-I’; other captures do not identify the capturer. The captured unit’s type is not named. En passant wording and square are unspecified."
-comparisonChecks: "Horizontal, vertical, long-diagonal, and short-diagonal check; bare ‘check’ for a knight. Diagonal length is measured from the checked king. Double-check wording is unspecified."
-comparisonPawnCaptures: "An initial pawn-capture opportunity is announced without a square. Afterwards the mover may ask Can-I? before moving. Specific pawn captures may be tried in succession; the first legal one proposed must be played."
-comparisonPromotions: "The booklet does not specify promotion announcements."
+comparisonIllegal: "Both players hear “Illegal move”. Only the mover sees the attempted move and may try again."
+comparisonCaptures: "Announce the square of the captured unit. Add “with Can-I” when a pawn captures after a positive answer that turn. For en passant, announce the removed pawn’s square."
+comparisonChecks: "Rank, file, long diagonal, short diagonal, or knight check. Announce both directions for double check."
+comparisonPawnCaptures: "The first legal pawn capture opportunity in the game counts as an automatic public yes. On later turns the mover may ask Can-I? once. Either answer leaves the mover free to try any move."
+comparisonPromotions: "Promotion is silent. Any resulting capture or check is announced."
 comparisonReserves: "Ordinary chess material; the booklet describes removing captured units, with no reserve or drop rule."
-comparisonContext: "BSG’s 1983 Dutch Can-I club rules, with an original scan and an English explanation. Historical reference; not yet playable online."
+comparisonContext: "Playable online. Based on BSG’s September 1983 booklet, with the online referee assumptions documented on the rules page."
 ---
 
 Dutch rules, also called **Can-I**, are a three-board form of Kriegspiel. This
@@ -30,9 +30,7 @@ The scan includes the cover, the September 1983 title page, and the one-page
 Can-I rules. Our thanks to **E. L. and T. d. R. of BSG** for locating the booklet
 and sharing the scan.
 
-The explanation below follows that club document. Details it leaves unstated
-are listed at the end. Dutch / Can-I is a published rules reference and is
-**not yet playable online** on Kriegspiel.org.
+You can play **Dutch / Can-I** by choosing **Dutch / Can-I** when creating a human game in the [online lobby](https://app.kriegspiel.org/lobby). The following sections describe the booklet. Our assumptions for online play follow the check announcements.
 
 ## Players, boards, and hidden information
 
@@ -54,9 +52,9 @@ rules concern hidden information and the referee’s announcements.
 
 **Can-I?** means **“Can I capture with a pawn?”**
 
-1. The referee automatically announces the first opportunity for a pawn  capture, without naming a target square.
-2. After that initial notice, the player to move may ask **Can-I?** before  moving. The referee must answer truthfully.
-3. A player who can capture with a pawn may ask about specific pawn captures  in succession. As soon as the player proposes a legal one, that move must  be played.
+1. The referee automatically announces the first opportunity for a pawn capture, without naming a target square.
+2. After that initial notice, the player to move may ask **Can-I?** before moving. The referee must answer truthfully.
+3. A player who can capture with a pawn may ask about specific pawn captures in succession. As soon as the player proposes a legal one, that move must be played.
 
 The binding rule concerns a specific legal pawn capture proposed by the
 player. The text does not separately say that a “yes” to the general Can-I?
@@ -101,18 +99,17 @@ The referee always announces check, using the following wording:
 The booklet says that whether a diagonal is short or long is measured from
 the checked king. It does not give a separate announcement for double check.
 
-## Details the booklet leaves open
+## Our assumptions for online play
 
-The one-page club explanation does not settle every convention needed for an
-automated referee:
+The 1983 BSG page is our primary source. We have not found a complete written ruleset that settles every referee call. These are Kriegspiel.org’s assumptions for the online game. We would welcome evidence of how clubs actually played.
 
-- **Initial notice:** whether it is given once for the whole game or separately for each player.
-- **Scope of Can-I:** whether the automatic first notice also triggers “with Can-I”, and how long an enquiry remains relevant to a later capture.
-- **Illegal attempts:** the referee prevents illegal moves, but the text does not say what rejection is spoken or whether the opponent hears it.
-- **En passant:** it does not specify whether the announced square is the removed pawn’s square or the capturing pawn’s destination, or whether “en passant” is said explicitly.
-- **Other announcements:** promotion, castling, double check, checkmate, stalemate, and draw announcements are not described separately.
+- **First opportunity.** Once per game, as soon as the player to move has a legal pawn capture, both players hear “White can capture with a pawn” or “Black can capture with a pawn”. This counts as a positive Can-I for that turn. No square or count is given. The first manual enquiry is available on the following turn.
+- **Later enquiries.** On any later turn the mover may ask “Can-I?” once. Both players hear the question and the yes or no. After either answer the mover may try any move, including a pawn advance, a pawn capture, or a move by another piece. They may switch after any failed try. The first legal move they propose is played.
+- **Captures.** A positive answer, automatic or requested, applies until that player completes the turn. If a pawn makes the capture, both players hear “with Can-I” and the capture square. Every other capture gives only the square. For en passant, announce the square where the captured pawn stood. For example, after a white pawn on e5 captures en passant on d6, announce d5. En passant counts as a legal pawn capture for Can-I.
+- **Illegal attempts.** Both players hear “Illegal move”. The attempted move and its squares are visible only to the mover, who tries again on the same turn.
+- **Checks and other calls.** We say “Knight check” for the booklet’s *schaak*. For double check we announce both directions. Castling and promotion are silent, and any resulting capture or check is announced. Checkmate wins, stalemate is a draw, and the platform’s standard draw rules apply.
 
-These are gaps in the written announcement procedure, not additional rules.
+If you have a complete set of Dutch / Can-I rules, or a source that corrects one of these assumptions, please email [any@kriegspiel.org](mailto:any@kriegspiel.org). We’ll promptly update the published rules and the online referee when the evidence clarifies a convention.
 
 ## Relationship to the earlier Dutch problem note
 
