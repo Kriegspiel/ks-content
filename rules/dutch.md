@@ -8,13 +8,13 @@ author: "Kriegspiel Team"
 tags: ["rules", "dutch", "can-i", "historical"]
 draft: false
 lifecycle: published
-version: "2.1.3"
-revision: "rules-dutch-r6"
+version: "2.1.4"
+revision: "rules-dutch-r7"
 lastReviewedAt: "2026-11-29"
 comparisonIllegal: "Both players hear “Illegal move”. Only the mover sees the attempted move and may try again."
 comparisonCaptures: "Announce the square of the captured unit. Add “with Can-I” when a pawn captures after a positive answer that turn. For en passant, announce the removed pawn’s square."
 comparisonChecks: "Rank, file, long diagonal, short diagonal, or knight check. Announce both directions for double check."
-comparisonPawnCaptures: "The first legal pawn capture opportunity in the game counts as an automatic public yes. On later turns the mover may ask Can-I? once. Either answer leaves the mover free to try any move."
+comparisonPawnCaptures: "Pawn captures can first be tried on the automatic public notice. On later turns asking Can-I? is optional. Yes allows any move. No rules out pawn captures for the rest of that turn."
 comparisonPromotions: "Promotion is silent. Any resulting capture or check is announced."
 comparisonReserves: "Ordinary chess material; the booklet describes removing captured units, with no reserve or drop rule."
 comparisonContext: "Playable online. Based on BSG’s September 1983 booklet, with the online referee assumptions documented on the rules page."
@@ -107,8 +107,8 @@ the checked king. It does not give a separate announcement for double check.
 
 The 1983 BSG page is our primary source. We have not found a complete written ruleset that settles every referee call. These are Kriegspiel.org’s assumptions for the online game. We would welcome evidence of how clubs actually played.
 
-- **First opportunity.** Once per game, as soon as the player to move has a legal pawn capture, both players hear “White can capture with a pawn” or “Black can capture with a pawn”. This counts as a positive Can-I for that turn. No square or count is given. The first manual enquiry is available on the following turn.
-- **Later enquiries.** On any later turn the mover may ask “Can-I?” once. Both players hear the question and the yes or no. After either answer the mover may try any move, including a pawn advance, a pawn capture, or a move by another piece. They may switch after any failed try. The first legal move they propose is played.
+- **First opportunity.** Neither player can try a pawn capture before the first notice. As soon as the player to move has a legal pawn capture, both players hear “White can capture with a pawn” or “Black can capture with a pawn”. This happens once per game and counts as a positive Can-I for that turn. The referee gives no square or count. The mover can try a pawn capture immediately or choose another move.
+- **Later enquiries.** On later turns the mover may try a pawn capture without asking, or ask “Can-I?” once. Both players hear the question and answer. After “Yes”, the mover may try any move. After “No”, pawn captures are unavailable for the rest of that turn, including en passant and capture promotions. Pawn advances and moves by other pieces, including captures, remain available. The first legal move proposed is played.
 - **Captures.** A positive answer, automatic or requested, applies until that player completes the turn. If a pawn makes the capture, both players hear “with Can-I” and the capture square. Every other capture gives only the square. For en passant, announce the square where the captured pawn stood. For example, after a white pawn on e5 captures en passant on d6, announce d5. En passant counts as a legal pawn capture for Can-I.
 - **Illegal attempts.** Both players hear “Illegal move”. The attempted move and its squares are visible only to the mover, who tries again on the same turn.
 - **Checks and other calls.** We say “Knight check” for the booklet’s *schaak*. For double check we announce both directions. Castling and promotion are silent, and any resulting capture or check is announced. Checkmate wins, stalemate is a draw, and the platform’s standard draw rules apply.
