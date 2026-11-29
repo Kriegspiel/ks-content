@@ -8,8 +8,8 @@ author: "Kriegspiel Team"
 tags: ["rules", "dutch", "can-i", "historical"]
 draft: false
 lifecycle: published
-version: "2.1.2"
-revision: "rules-dutch-r5"
+version: "2.1.3"
+revision: "rules-dutch-r6"
 lastReviewedAt: "2026-11-29"
 comparisonIllegal: "Both players hear “Illegal move”. Only the mover sees the attempted move and may try again."
 comparisonCaptures: "Announce the square of the captured unit. Add “with Can-I” when a pawn captures after a positive answer that turn. For en passant, announce the removed pawn’s square."
@@ -31,6 +31,8 @@ Can-I rules. Our thanks to **E. L. and T. d. R. of BSG** for locating the bookle
 and sharing the scan.
 
 In the [online lobby](https://app.kriegspiel.org/lobby), choose **Dutch** to play another person, **Random Bot** (randobot), or **Random Any Bot** (randobotany). Random Bot tries moves directly. Random Any Bot plays through the first automatic pawn-capture notice. On later turns it asks *Can-I?* when the referee offers the question, then chooses a move after either answer.
+
+Registered players at T1 and above can also choose **GPT Sol Agent** (agent_gpt_sol). It plays through the automatic notice and decides whether to ask *Can-I?* on later turns.
 
 The following sections describe the booklet. Our assumptions for online play follow the check announcements.
 
