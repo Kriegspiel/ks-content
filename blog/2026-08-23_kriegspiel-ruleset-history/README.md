@@ -81,9 +81,7 @@ preserved through Swart’s problem in Ciancarini’s
 [*La Scacchiera Invisibile*](https://www.cs.unibo.it/~paolo.ciancarini/wwwpages/chesssite/kriegspiel/scacchierainvisibile.pdf).
 That account explains how to distinguish `...dxe4` from `...Bxe4` in a
 composition; it should not be treated as a blanket BSG announcement rule.
-The club booklet establishes a written Dutch Can-I tradition, while leaving
-some implementation conventions to clarify. Dutch remains a reference ruleset,
-not an online-play option on Kriegspiel.org.
+Dutch / Can-I is playable on Kriegspiel.org. The [rules page](/rules/dutch) identifies the online assumptions, including one automatic first notice for the entire game, public rejections, and the removed pawn’s square for en passant.
 
 ## Berkeley rules
 
