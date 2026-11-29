@@ -54,13 +54,9 @@ rules concern hidden information and the referee’s announcements.
 
 **Can-I?** means **“Can I capture with a pawn?”**
 
-1. The referee automatically announces the first opportunity for a pawn
-   capture, without naming a target square.
-2. After that initial notice, the player to move may ask **Can-I?** before
-   moving. The referee must answer truthfully.
-3. A player who can capture with a pawn may ask about specific pawn captures
-   in succession. As soon as the player proposes a legal one, that move must
-   be played.
+1. The referee automatically announces the first opportunity for a pawn  capture, without naming a target square.
+2. After that initial notice, the player to move may ask **Can-I?** before  moving. The referee must answer truthfully.
+3. A player who can capture with a pawn may ask about specific pawn captures  in succession. As soon as the player proposes a legal one, that move must  be played.
 
 The binding rule concerns a specific legal pawn capture proposed by the
 player. The text does not separately say that a “yes” to the general Can-I?
@@ -74,7 +70,7 @@ Whenever a capture takes place, the referee announces the square.
 If a player captures with a pawn for which **Can-I?** was asked, the referee
 adds **“with Can-I”**. The booklet gives this example:
 
-> Wit slaat met Can-I op f6.
+*“Wit slaat met Can-I op f6.”*
 
 In English: **“White captures with Can-I on f6.”**
 
@@ -110,17 +106,11 @@ the checked king. It does not give a separate announcement for double check.
 The one-page club explanation does not settle every convention needed for an
 automated referee:
 
-- **Initial notice:** whether it is given once for the whole game or separately
-  for each player.
-- **Scope of Can-I:** whether the automatic first notice also triggers “with
-  Can-I”, and how long an enquiry remains relevant to a later capture.
-- **Illegal attempts:** the referee prevents illegal moves, but the text does
-  not say what rejection is spoken or whether the opponent hears it.
-- **En passant:** it does not specify whether the announced square is the
-  removed pawn’s square or the capturing pawn’s destination, or whether “en
-  passant” is said explicitly.
-- **Other announcements:** promotion, castling, double check, checkmate,
-  stalemate, and draw announcements are not described separately.
+- **Initial notice:** whether it is given once for the whole game or separately for each player.
+- **Scope of Can-I:** whether the automatic first notice also triggers “with Can-I”, and how long an enquiry remains relevant to a later capture.
+- **Illegal attempts:** the referee prevents illegal moves, but the text does not say what rejection is spoken or whether the opponent hears it.
+- **En passant:** it does not specify whether the announced square is the removed pawn’s square or the capturing pawn’s destination, or whether “en passant” is said explicitly.
+- **Other announcements:** promotion, castling, double check, checkmate, stalemate, and draw announcements are not described separately.
 
 These are gaps in the written announcement procedure, not additional rules.
 
