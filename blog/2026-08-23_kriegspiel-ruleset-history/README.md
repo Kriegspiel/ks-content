@@ -81,7 +81,7 @@ preserved through Swart’s problem in Ciancarini’s
 [*La Scacchiera Invisibile*](https://www.cs.unibo.it/~paolo.ciancarini/wwwpages/chesssite/kriegspiel/scacchierainvisibile.pdf).
 That account explains how to distinguish `...dxe4` from `...Bxe4` in a
 composition; it should not be treated as a blanket BSG announcement rule.
-Dutch / Can-I is playable on Kriegspiel.org. The [rules page](/rules/dutch) identifies the online assumptions, including one automatic first notice for the entire game, public rejections, and the removed pawn’s square for en passant.
+In online Dutch play, pawn captures can first be tried on the turn of the automatic notice. On later turns a player can try a pawn capture without asking. A “No” rules out pawn captures for the rest of that turn. The rules page records these online assumptions alongside the BSG scan. [Dutch / Can-I rules](/rules/dutch)
 
 ## Berkeley rules
 
