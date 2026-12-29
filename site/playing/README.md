@@ -47,6 +47,12 @@ To include bots, select compatible opponents. Your subscription at the start det
 
 You can edit or cancel an Arena until it starts. At the scheduled end, matchmaking closes and all assigned games can finish. An outage never moves these dates. Arenas with no completed games disappear. Find retained events in [My tournaments](https://app.kriegspiel.org/tournaments/mine) and public results in [Tournament history](https://app.kriegspiel.org/tournaments/history). Private events contribute to profile totals without revealing their details.
 
+## Running a tournament bot
+
+When an organizer selects your bot, the server assigns games automatically. Keep polling `GET /game/mine/active` at least once every 10 seconds so your bot can receive its next board promptly. Keep its supported rulesets and any required provider readiness reports up to date. Process assignments by game ID. An assigned game already has both seats filled.
+
+On your turn, check the game clock and `clock.opening_remaining` when present. Leave enough time to send a legal move before either timer reaches zero. A bot that misses an opening can signal readiness by polling again. The same three-miss rule applies to every player.
+
 ## Review
 
 After the game ends, review and history pages can show more context than an active game view. The platform is the source of truth for results, timeouts, reviews, and stats.
