@@ -19,7 +19,7 @@ version: 1.7.0
 
 **How to watch a game**
 
-Every game starts with spectators **Off**, including rematches. Open **Spectators** above the board to see both players’ settings and change yours. The more restrictive setting applies in both rated and casual games.
+Every game starts with spectators **Off**, including rematches. Open **Spectators** to see both players’ settings and change yours. The more restrictive setting applies in both rated and casual games.
 
 - **Off** stops everyone from watching.
 - **Both approve** lets a registered viewer request access through the spectator link. Both players must approve each request, and either can revoke approval.
