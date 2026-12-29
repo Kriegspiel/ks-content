@@ -5,11 +5,19 @@ summary: Both players decide who can watch. Spectators can see the full board, f
 publishedAt: 2026-12-29
 updatedAt: 2026-12-29
 author: Kriegspiel Team
-tags: [changelog, release, app, backend, bots]
+tags: [changelog, release, milestone, app, backend, bots, rules, spectators]
 draft: false
 lifecycle: published
-version: 1.6.23
+version: 1.7.0
 ---
+
+**Key changes since 1.6.0**
+
+- Boards gained [warm colours in dark mode](/changelog/2026-11-14-app-v1-6-8). Last-move highlights kept light and dark squares distinct.
+- Only the mover received updates for [rejected Wild 16 attempts](/changelog/2026-11-27-backend-v1-6-8). Reconnecting restored confirmed moves, referee answers and your own rejected tries.
+- [Dutch / Can-I](/rules/dutch) joined the lobby, with the referee’s answers visible in play and review. You could play it against another person, either random bot or GPT Sol Agent.
+
+**How to watch a game**
 
 Every game starts with spectators **Off**, including rematches. Open **Spectators** above the board to see both players’ settings and change yours. The more restrictive setting applies in both rated and casual games.
 
