@@ -49,3 +49,18 @@ The original three-page BSG scan is preserved without modification at
 publishes it at `/sources/bsg-wedstrijdboekje-1983-can-i.pdf`; it does not publish
 arbitrary files from the content repository. Attribution belongs on the rules
 page; private correspondence is not part of the public source asset.
+
+## Changelog
+
+Use the `milestone` tag for one article per product milestone. Its title names
+the main change, its summary explains the impact and its Markdown body lists
+the highlights since the previous milestone. Keep the version in `version`.
+The index displays these articles in version order. Other notes stay in the
+archive. All published notes keep their individual URLs and feed entries.
+
+For a retrospective, set `releasedAt` to the original release date. Keep
+`publishedAt` as the date the article was first published.
+
+`site/changelog/README.md` supplies the page title, description and current
+plans. Set `inProgress` to the series under development and use the body for
+planned changes. This section appears only on the index.
