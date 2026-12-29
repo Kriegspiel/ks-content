@@ -15,4 +15,4 @@ While [watching a live game](/changelog/2026-12-29-live-spectators), select an a
 
 The board stays on the attempt you selected as new moves arrive. Choose the newest entry or **Back to live** to follow play again. The clocks keep ticking while you review. Attempts that the referee keeps private stay hidden during the game.
 
-When you’re playing, open **Spectators** above the board. Your slider is on top. Your opponent’s read-only slider sits directly below it, with both settings aligned so you can compare them.
+When you’re playing, open **Spectators**. Your slider is on top. Your opponent’s read-only slider sits directly below it, with both settings aligned so you can compare them.
