@@ -10,4 +10,4 @@ draft: false
 inProgress: 1.7.x
 ---
 
-We’re working on further **visibility improvements**, **achievements** and **tournaments**.
+We’re working on further **visibility improvements**, **achievements** and ****more tournament formats****.
