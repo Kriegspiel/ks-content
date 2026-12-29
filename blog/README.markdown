@@ -10,6 +10,7 @@
 
 ### Still in draft and awaiting completion
 
+- [Why we’d keep Elo for now](./2027-03-01_why-wed-keep-elo/README.md) · Planned for March 2027
 - [The Berkeley Kriegspiel problem database](./2026-10-23_berkeley-problem-database/README.md)
 - [Books and manuscripts for Kriegspiel](./2026-09-23_kriegspiel-books-manuscripts/README.md)
 - [A history of Kriegspiel rulesets](./2026-08-23_kriegspiel-ruleset-history/README.md)
