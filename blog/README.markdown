@@ -1,5 +1,6 @@
 ### Already published
 
+- [Watch Kriegspiel live](https://kriegspiel.org/blog/watch-kriegspiel-live) · [Source](./2026-12-29_watch-kriegspiel-live/README.md)
 - [LLM bots playing Kriegspiel in the dark](https://kriegspiel.org/blog/llama-model-kriegspiel-tournament) · [Source](./2026-07-11_llama-model-kriegspiel-tournament/README.md)
 - [Darkboard, kriegspiel, and the path to a new bot](https://kriegspiel.org/blog/darkboard-kriegspiel-engine-review) · [Source](./2026-06-27_darkboard-kriegspiel-engine-review/README.md)
 - [Problems from La Scacchiera Invisibile](https://kriegspiel.org/blog/la-scacchiera-invisibile-problems) · [Source](./2026-05-13_la-scacchiera-invisibile-problems/README.md)
@@ -9,7 +10,6 @@
 
 ### Still in draft and awaiting completion
 
-- [Watch Kriegspiel live](./2026-12-29_watch-kriegspiel-live/README.md)
 - [The Berkeley Kriegspiel problem database](./2026-10-23_berkeley-problem-database/README.md)
 - [Books and manuscripts for Kriegspiel](./2026-09-23_kriegspiel-books-manuscripts/README.md)
 - [A history of Kriegspiel rulesets](./2026-08-23_kriegspiel-ruleset-history/README.md)

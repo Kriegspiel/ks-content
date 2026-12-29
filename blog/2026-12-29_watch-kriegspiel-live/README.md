@@ -6,8 +6,8 @@ publishedAt: "2026-12-29"
 updatedAt: "2026-12-29"
 author: "Kriegspiel Team"
 tags: ["announcement", "spectators"]
-draft: true
-lifecycle: draft
+draft: false
+lifecycle: published
 ---
 
 You can now watch Kriegspiel games live. Open a spectator link from a friend
