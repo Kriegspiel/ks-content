@@ -1,20 +1,15 @@
 ---
-title: Version 0.9.40 foundations, trust, and discoverability baseline
+title: The public rules site
 slug: 2026-03-27-slice-940-trust-discoverability
-summary: Foundation contracts, rules publishing, SEO/structured-data baseline, analytics privacy contract, and legal pages.
+summary: Players could read the Berkeley and Wild 16 rules on Kriegspiel.org before online play opened.
 publishedAt: 2026-03-27
-updatedAt: 2026-03-27
+updatedAt: 2026-12-30
 author: Kriegspiel Team
-tags: [changelog, step-900, seo, legal, analytics]
+tags: [changelog, release, milestone, website, rules]
 draft: false
 lifecycle: published
 version: 0.9.40
 ---
-Version `0.9.40` combines the earlier `0.9.10` baseline with the broader trust and discoverability release.
 
-Highlights:
-- Information architecture, route contracts, and the core content schema baseline were locked.
-- Rules pages now publish revision IDs and changelog linkage.
-- Route-level SEO metadata and JSON-LD structured data are emitted on core routes.
-- Analytics event catalog is constrained by a no-PII contract and tested.
-- Privacy and Terms pages are now first-class public routes.
+- Each ruleset showed its revision and linked to the changelog so readers could follow changes.
+- The site also published its privacy policy and terms of use.
