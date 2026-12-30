@@ -8,7 +8,7 @@ author: Kriegspiel Team
 tags: [changelog, release, achievements]
 draft: false
 lifecycle: published
-version: 1.8.0
+version: 1.7.8
 ---
 
 Visit your profile and look below **Stats**. Your rarest badges appear first. Select one to see how you earned it, then open the level ladder to find everyone who reached that level.
