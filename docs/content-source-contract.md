@@ -55,12 +55,12 @@ page; private correspondence is not part of the public source asset.
 Use the `milestone` tag for one article per product milestone. Its title names
 the main change, its summary explains the impact and its Markdown body lists
 the highlights since the previous milestone. Keep the version in `version`.
-The index displays these articles in version order. Other notes stay in the
-archive. All published notes keep their individual URLs and feed entries.
+The index displays only these articles in descending numeric version order.
+All published notes, including component releases, keep their individual
+URLs, feed entries and sitemap entries.
 
 For a retrospective, set `releasedAt` to the original release date. Keep
 `publishedAt` as the date the article was first published.
 
-`site/changelog/README.md` supplies the page title, description and current
-plans. Set `inProgress` to the series under development and use the body for
-planned changes. This section appears only on the index.
+`site/changelog/README.md` supplies the index title and description.
+Only published releases appear on the page.
