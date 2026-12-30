@@ -1,13 +1,17 @@
 {
   "name": "ks-content",
   "private": true,
-  "version": "0.1.1",
+  "version": "0.2.0",
   "type": "module",
   "scripts": {
     "lint:markdown": "node scripts/lint-markdown.mjs",
     "lint:links": "node scripts/lint-links.mjs",
     "validate:frontmatter": "node scripts/validate-frontmatter.mjs",
     "build:content-index": "node scripts/build-content-index.mjs",
-    "validate:content-policy": "node scripts/check-content-policy.mjs"
+    "validate:content-policy": "node scripts/check-content-policy.mjs",
+    "validate:achievements": "node --test binary/achievements/tools/validate.mjs"
+  },
+  "devDependencies": {
+    "sharp": "0.34.5"
   }
 }

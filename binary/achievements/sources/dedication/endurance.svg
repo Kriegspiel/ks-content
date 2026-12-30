@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="768" height="768"><path d="M500 9 930 256V752L500 999 70 752V256Z" fill="#080f2b"></path>
+<path d="M500 39 904 271V737L500 969 96 737V271Z" fill="none" stroke="#fff1d5" stroke-width="10"></path>
+<circle cx="500" cy="365" r="239" fill="#ffbc1d"></circle>
+<g transform="translate(212 115) scale(9)" stroke-linejoin="round" stroke-linecap="round"><path d="M12 9H52C52 25 42 25 37 32 42 39 52 39 52 55H12C12 39 22 39 27 32 22 25 12 25 12 9Z" fill="#fff1d5" stroke="#080f2b" stroke-width="2.4"></path>
+<rect x="9" y="4" width="46" height="7" rx="1" fill="#fff1d5" stroke="#080f2b" stroke-width="2.4"></rect>
+<rect x="9" y="53" width="46" height="7" rx="1" fill="#fff1d5" stroke="#080f2b" stroke-width="2.4"></rect>
+<path d="M21 17H43L32 28ZM19 50 32 39 45 50Z" fill="#080f2b" stroke="#080f2b" stroke-width="0.6"></path></g>
+<g shape-rendering="geometricPrecision"><path d="M549 399H607V457H549ZM607 457H665V515H607ZM549 515H607V573H549ZM665 515H723V573H665ZM607 573H665V631H607Z" fill="#080f2b"></path>
+<path d="M607 399H665V457H607ZM665 457H723V515H665ZM607 515H665V573H607Z" fill="#fff1d5" stroke="#080f2b" stroke-width="3"></path></g></svg>

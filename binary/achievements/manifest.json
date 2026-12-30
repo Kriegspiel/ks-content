@@ -1,0 +1,406 @@
+{
+  "centurion": {
+    "file": "dedication/centurion.webp",
+    "hue": "#ffbc1d"
+  },
+  "seven-days": {
+    "file": "dedication/seven-days.webp",
+    "hue": "#ffbc1d"
+  },
+  "perfect-month": {
+    "file": "dedication/perfect-month.webp",
+    "hue": "#ffbc1d"
+  },
+  "unstoppable": {
+    "file": "dedication/unstoppable.webp",
+    "hue": "#ffbc1d"
+  },
+  "on-fire": {
+    "file": "dedication/on-fire.webp",
+    "hue": "#ffbc1d"
+  },
+  "marathon": {
+    "file": "dedication/marathon.webp",
+    "hue": "#ffbc1d"
+  },
+  "double-shift": {
+    "file": "dedication/double-shift.webp",
+    "hue": "#ffbc1d"
+  },
+  "endurance": {
+    "file": "dedication/endurance.webp",
+    "hue": "#ffbc1d"
+  },
+  "early-bird": {
+    "file": "dedication/early-bird.webp",
+    "hue": "#ffbc1d"
+  },
+  "night-owl": {
+    "file": "dedication/night-owl.webp",
+    "hue": "#ffbc1d"
+  },
+  "new-year": {
+    "file": "dedication/new-year.webp",
+    "hue": "#ffbc1d"
+  },
+  "around-the-clock": {
+    "file": "dedication/around-the-clock.webp",
+    "hue": "#ffbc1d"
+  },
+  "regular": {
+    "file": "dedication/regular.webp",
+    "hue": "#ffbc1d"
+  },
+  "creature-of-habit": {
+    "file": "dedication/creature-of-habit.webp",
+    "hue": "#ffbc1d"
+  },
+  "triumphant": {
+    "file": "victory/triumphant.webp",
+    "hue": "#e12554"
+  },
+  "hat-trick": {
+    "file": "victory/hat-trick.webp",
+    "hue": "#e12554"
+  },
+  "winning-streak": {
+    "file": "victory/winning-streak.webp",
+    "hue": "#e12554"
+  },
+  "invincible": {
+    "file": "victory/invincible.webp",
+    "hue": "#e12554"
+  },
+  "first-blood": {
+    "file": "victory/first-blood.webp",
+    "hue": "#e12554"
+  },
+  "giant-slayer": {
+    "file": "victory/giant-slayer.webp",
+    "hue": "#e12554"
+  },
+  "david-and-goliath": {
+    "file": "victory/david-and-goliath.webp",
+    "hue": "#e12554"
+  },
+  "phoenix": {
+    "file": "victory/phoenix.webp",
+    "hue": "#e12554"
+  },
+  "against-the-odds": {
+    "file": "victory/against-the-odds.webp",
+    "hue": "#e12554"
+  },
+  "black-banner": {
+    "file": "victory/black-banner.webp",
+    "hue": "#e12554"
+  },
+  "white-banner": {
+    "file": "victory/white-banner.webp",
+    "hue": "#e12554"
+  },
+  "quick-work": {
+    "file": "victory/quick-work.webp",
+    "hue": "#e12554"
+  },
+  "crowning-glory": {
+    "file": "victory/crowning-glory.webp",
+    "hue": "#e12554"
+  },
+  "safe-and-sound": {
+    "file": "victory/safe-and-sound.webp",
+    "hue": "#e12554"
+  },
+  "light-touch": {
+    "file": "victory/light-touch.webp",
+    "hue": "#e12554"
+  },
+  "foot-soldier": {
+    "file": "checkmates/foot-soldier.webp",
+    "hue": "#ff4b1c"
+  },
+  "knightfall": {
+    "file": "checkmates/knightfall.webp",
+    "hue": "#ff4b1c"
+  },
+  "on-the-diagonal": {
+    "file": "checkmates/on-the-diagonal.webp",
+    "hue": "#ff4b1c"
+  },
+  "castle-keep": {
+    "file": "checkmates/castle-keep.webp",
+    "hue": "#ff4b1c"
+  },
+  "her-majesty": {
+    "file": "checkmates/her-majesty.webp",
+    "hue": "#ff4b1c"
+  },
+  "double-trouble": {
+    "file": "checkmates/double-trouble.webp",
+    "hue": "#ff4b1c"
+  },
+  "instant-promotion": {
+    "file": "checkmates/instant-promotion.webp",
+    "hue": "#ff4b1c"
+  },
+  "smothered": {
+    "file": "checkmates/smothered.webp",
+    "hue": "#ff4b1c"
+  },
+  "uncovered": {
+    "file": "checkmates/uncovered.webp",
+    "hue": "#ff4b1c"
+  },
+  "cornered": {
+    "file": "checkmates/cornered.webp",
+    "hue": "#ff4b1c"
+  },
+  "on-the-edge": {
+    "file": "checkmates/on-the-edge.webp",
+    "hue": "#ff4b1c"
+  },
+  "back-rank": {
+    "file": "checkmates/back-rank.webp",
+    "hue": "#ff4b1c"
+  },
+  "in-passing": {
+    "file": "checkmates/in-passing.webp",
+    "hue": "#ff4b1c"
+  },
+  "royal-entrance": {
+    "file": "checkmates/royal-entrance.webp",
+    "hue": "#ff4b1c"
+  },
+  "without-warning": {
+    "file": "checkmates/without-warning.webp",
+    "hue": "#ff4b1c"
+  },
+  "last-man-standing": {
+    "file": "survival/last-man-standing.webp",
+    "hue": "#00b77c"
+  },
+  "still-afloat": {
+    "file": "survival/still-afloat.webp",
+    "hue": "#00b77c"
+  },
+  "hold-the-line": {
+    "file": "survival/hold-the-line.webp",
+    "hue": "#00b77c"
+  },
+  "great-escape": {
+    "file": "survival/great-escape.webp",
+    "hue": "#00b77c"
+  },
+  "nowhere-to-go": {
+    "file": "survival/nowhere-to-go.webp",
+    "hue": "#00b77c"
+  },
+  "peace-treaty": {
+    "file": "survival/peace-treaty.webp",
+    "hue": "#00b77c"
+  },
+  "under-fire": {
+    "file": "survival/under-fire.webp",
+    "hue": "#00b77c"
+  },
+  "fortress": {
+    "file": "survival/fortress.webp",
+    "hue": "#00b77c"
+  },
+  "against-all-odds": {
+    "file": "survival/against-all-odds.webp",
+    "hue": "#00b77c"
+  },
+  "unbroken": {
+    "file": "survival/unbroken.webp",
+    "hue": "#00b77c"
+  },
+  "immortal": {
+    "file": "survival/immortal.webp",
+    "hue": "#00b77c"
+  },
+  "deja-vu": {
+    "file": "survival/deja-vu.webp",
+    "hue": "#00b77c"
+  },
+  "fifty-shades-of-grey": {
+    "file": "survival/fifty-shades-of-grey.webp",
+    "hue": "#00b77c"
+  },
+  "eternity": {
+    "file": "survival/eternity.webp",
+    "hue": "#00b77c"
+  },
+  "punching-above": {
+    "file": "survival/punching-above.webp",
+    "hue": "#00b77c"
+  },
+  "explorer": {
+    "file": "exploration/explorer.webp",
+    "hue": "#258bef"
+  },
+  "cartographer": {
+    "file": "exploration/cartographer.webp",
+    "hue": "#258bef"
+  },
+  "trailblazer": {
+    "file": "exploration/trailblazer.webp",
+    "hue": "#258bef"
+  },
+  "lift-off": {
+    "file": "exploration/lift-off.webp",
+    "hue": "#258bef"
+  },
+  "full-orbit": {
+    "file": "exploration/full-orbit.webp",
+    "hue": "#258bef"
+  },
+  "far-horizons": {
+    "file": "exploration/far-horizons.webp",
+    "hue": "#258bef"
+  },
+  "fair-winds": {
+    "file": "exploration/fair-winds.webp",
+    "hue": "#258bef"
+  },
+  "out-of-sight": {
+    "file": "exploration/out-of-sight.webp",
+    "hue": "#258bef"
+  },
+  "world-tour": {
+    "file": "exploration/world-tour.webp",
+    "hue": "#258bef"
+  },
+  "beacon": {
+    "file": "exploration/beacon.webp",
+    "hue": "#258bef"
+  },
+  "globetrotter": {
+    "file": "exploration/globetrotter.webp",
+    "hue": "#258bef"
+  },
+  "true-colours": {
+    "file": "exploration/true-colours.webp",
+    "hue": "#258bef"
+  },
+  "diplomat": {
+    "file": "exploration/diplomat.webp",
+    "hue": "#258bef"
+  },
+  "grand-slam": {
+    "file": "exploration/grand-slam.webp",
+    "hue": "#258bef"
+  },
+  "open-invitation": {
+    "file": "community/open-invitation.webp",
+    "hue": "#9951df"
+  },
+  "social-circle": {
+    "file": "community/social-circle.webp",
+    "hue": "#9951df"
+  },
+  "old-friends": {
+    "file": "community/old-friends.webp",
+    "hue": "#9951df"
+  },
+  "rivals": {
+    "file": "community/rivals.webp",
+    "hue": "#9951df"
+  },
+  "good-sport": {
+    "file": "community/good-sport.webp",
+    "hue": "#9951df"
+  },
+  "one-more-game": {
+    "file": "community/one-more-game.webp",
+    "hue": "#9951df"
+  },
+  "both-sides": {
+    "file": "community/both-sides.webp",
+    "hue": "#9951df"
+  },
+  "kindred-spirits": {
+    "file": "community/kindred-spirits.webp",
+    "hue": "#9951df"
+  },
+  "friendly-contest": {
+    "file": "community/friendly-contest.webp",
+    "hue": "#9951df"
+  },
+  "familiar-faces": {
+    "file": "community/familiar-faces.webp",
+    "hue": "#9951df"
+  },
+  "long-friendship": {
+    "file": "community/long-friendship.webp",
+    "hue": "#9951df"
+  },
+  "round-table": {
+    "file": "community/round-table.webp",
+    "hue": "#9951df"
+  },
+  "travel-companions": {
+    "file": "community/travel-companions.webp",
+    "hue": "#9951df"
+  },
+  "honours-even": {
+    "file": "community/honours-even.webp",
+    "hue": "#9951df"
+  },
+  "clairvoyant": {
+    "file": "kriegspiel-mastery/clairvoyant.webp",
+    "hue": "#00c2b8"
+  },
+  "clear-path": {
+    "file": "kriegspiel-mastery/clear-path.webp",
+    "hue": "#00c2b8"
+  },
+  "master-of-directions": {
+    "file": "kriegspiel-mastery/master-of-directions.webp",
+    "hue": "#00c2b8"
+  },
+  "echo-location": {
+    "file": "kriegspiel-mastery/echo-location.webp",
+    "hue": "#00c2b8"
+  },
+  "bullseye": {
+    "file": "kriegspiel-mastery/bullseye.webp",
+    "hue": "#00c2b8"
+  },
+  "dinner-for-two": {
+    "file": "kriegspiel-mastery/dinner-for-two.webp",
+    "hue": "#00c2b8"
+  },
+  "double-vision": {
+    "file": "kriegspiel-mastery/double-vision.webp",
+    "hue": "#00c2b8"
+  },
+  "changing-guard": {
+    "file": "kriegspiel-mastery/changing-guard.webp",
+    "hue": "#00c2b8"
+  },
+  "passing-through": {
+    "file": "kriegspiel-mastery/passing-through.webp",
+    "hue": "#00c2b8"
+  },
+  "good-question": {
+    "file": "kriegspiel-mastery/good-question.webp",
+    "hue": "#00c2b8"
+  },
+  "understudy": {
+    "file": "kriegspiel-mastery/understudy.webp",
+    "hue": "#00c2b8"
+  },
+  "perfect-sight": {
+    "file": "kriegspiel-mastery/perfect-sight.webp",
+    "hue": "#00c2b8"
+  },
+  "return-fire": {
+    "file": "kriegspiel-mastery/return-fire.webp",
+    "hue": "#00c2b8"
+  },
+  "special-delivery": {
+    "file": "kriegspiel-mastery/special-delivery.webp",
+    "hue": "#00c2b8"
+  }
+}
