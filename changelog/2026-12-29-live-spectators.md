@@ -3,9 +3,9 @@ title: Watch a live Kriegspiel game
 slug: 2026-12-29-live-spectators
 summary: Both players decide who can watch. Spectators can see the full board, follow the referee’s calls and switch between White and Black.
 publishedAt: 2026-12-29
-updatedAt: 2026-12-29
+updatedAt: 2026-12-30
 author: Kriegspiel Team
-tags: [changelog, release, milestone, app, backend, bots, rules, spectators]
+tags: [changelog, release, app, backend, bots, rules, spectators]
 draft: false
 lifecycle: published
 version: 1.7.0
